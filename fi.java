@@ -9,8 +9,8 @@ class fi{
     
     public static void main (String[] args){
        
-        System.out.println("maze--");
-        
+        System.out.println("maze--4");
+        System.out.println("m")
         maze maze = new maze();
         char[][] e= {{'+','+','.','+'},{'.','.','.','+'}};
         char[][]e2 = {{'+','+','+'},{'.','.','.'},{'+','+','+'}};
